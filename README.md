@@ -2,6 +2,8 @@
 
 # Marrow Health MCP server (`marrow-mcp`)
 
+[![MarrowHealth/marrow-mcp MCP server](https://glama.ai/mcp/servers/MarrowHealth/marrow-mcp/badges/score.svg)](https://glama.ai/mcp/servers/MarrowHealth/marrow-mcp)
+
 Let your AI agents read your own Apple Health data.
 
 [Marrow](https://marrowhealthapp.com/) is a free iOS app that tracks 178
